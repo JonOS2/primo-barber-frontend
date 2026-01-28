@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/primo-barber-frontend/static/css/main.028f9533.css",
+    "main.js": "/primo-barber-frontend/static/js/main.615f5d1b.js",
+    "index.html": "/primo-barber-frontend/index.html",
+    "main.028f9533.css.map": "/primo-barber-frontend/static/css/main.028f9533.css.map",
+    "main.615f5d1b.js.map": "/primo-barber-frontend/static/js/main.615f5d1b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.028f9533.css",
+    "static/js/main.615f5d1b.js"
+  ]
+}
