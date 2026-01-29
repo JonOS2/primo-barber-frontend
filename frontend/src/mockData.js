@@ -13,7 +13,7 @@ export const servicesData = [
   {
     id: 1,
     name: "Corte Clássico",
-    description: "Corte tradicional com acabamento impecável e lavagem completa",
+    description: "Corte tradicional e lavagem completa",
     price: "R$ 60",
     duration: "45 min",
     image: "https://images.pexels.com/photos/7518761/pexels-photo-7518761.jpeg"
